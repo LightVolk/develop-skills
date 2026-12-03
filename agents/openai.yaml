@@ -1,0 +1,4 @@
+interface:
+  display_name: "Important Notes Sync"
+  short_description: "Обновляет внешний important-notes.md после важных изменений в коде."
+  default_prompt: "Используй этот skill после значимых кодовых изменений; записывай заметку только во внешний каталог, заданный пользователем, и спроси путь, если он не указан."
